@@ -1,10 +1,10 @@
-# Pokemon Cache & List (Exact Line Implementation)
+# Pokemon Cache & List
 
 ## Overview
 - Spring Boot backend that keeps a warm cache of PokeAPI data (listing + weaknesses) so repeated requests stay fast and affordable.
 - Frontend clients can render an infinite scroll list from the cached data; each entry exposes the default sprites, name, types, and computed weaknesses provided by the backend.
 
-## API (Exact Behavior)
+## API
 - `GET /api/pokemon`
   - Query parameters: `offset` (defaults to `0`) and `limit` (defaults to `20`).
   - Response shape mirrors `PokemonResponse`: `offset`, `limit`, and `details`.

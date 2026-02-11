@@ -34,5 +34,5 @@
 - Point the frontend or other clients at `/api/pokemon` and rely on the backend for caching, weakness enrichment, and scheduled warming.
 
 ## Notes
-- Sprites, types, and weaknesses are derived directly from PokeAPI payloads; region metadata is omitted because the upstream source spans many games without a definitive value.
+- Sprites, types, regions and weaknesses are derived directly from PokeAPI payloads.
 - Types and weaknesses are exposed as lists (not comma-separated strings) so clients can format them as desired.

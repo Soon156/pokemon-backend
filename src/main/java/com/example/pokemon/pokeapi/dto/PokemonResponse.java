@@ -30,7 +30,7 @@ public class PokemonResponse {
     public static class PokemonDetails {
         private String front_image_url;
         private String back_image_url;
-        // private String region;
+        private List<String> region;
         private String name;
         private List<String> types;
         private Weakness weakness;

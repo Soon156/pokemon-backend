@@ -24,6 +24,7 @@ public class PokemonServicesImpl implements PokemonServices {
     private static final String API_BASE_URL = "https://pokeapi.co/api/v2/";
     private final RestTemplate restTemplate;
     private final PokemonWeaknessService pokemonWeaknessService;
+    private final PokemonRegionService pokemonRegionService;
 
     @Override
     @Cacheable(value = "pokemonListing", key = "'offset:' + #offset + ':limit:' + #limit")
@@ -79,6 +80,7 @@ public class PokemonServicesImpl implements PokemonServices {
         List<String> types = extractTypes(detail);
         pokemonDetails.setTypes(types);
         pokemonDetails.setWeakness(buildWeakness(types));
+        pokemonDetails.setRegion(pokemonRegionService.getPokemonRegions(pokemonDetails.getName()));
         return pokemonDetails;
     }
 

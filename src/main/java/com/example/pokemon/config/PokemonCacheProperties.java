@@ -22,7 +22,7 @@ public class PokemonCacheProperties {
     /**
      * Number of pages to warm each refresh cycle.
      */
-    private int pageCount = 5;
+    private int pageCount = 3;
 
     /**
      * Whether to evict entries before warming the cache.
